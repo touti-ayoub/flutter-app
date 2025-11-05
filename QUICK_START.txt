@@ -1,0 +1,203 @@
+================================================================================
+  TRAVEL APP - QUICK START GUIDE
+================================================================================
+
+📱 STEP-BY-STEP INSTRUCTIONS TO RUN YOUR APP
+================================================================================
+
+STEP 1: INSTALL DEPENDENCIES
+----------------------------
+Open Terminal/Command Prompt in your project folder and run:
+
+  flutter pub get
+
+This will download all required packages (sqflite, crypto, google_fonts, etc.)
+
+STEP 2: RUN THE APP
+------------------
+After packages are installed, run:
+
+  flutter run
+
+Or press F5 in VS Code / Run button in Android Studio
+
+STEP 3: TEST THE APP
+-------------------
+📝 CREATE AN ACCOUNT:
+  1. Click "Register" button
+  2. Fill in the form:
+     - Full Name: John Doe
+     - Email: test@example.com
+     - Phone: (optional)
+     - Password: test123
+     - Confirm Password: test123
+  3. Click "Register"
+
+🔐 LOGIN:
+  1. Enter email: test@example.com
+  2. Enter password: test123
+  3. Click "Login"
+  4. You're in! Welcome to the home page!
+
+🔄 RESET PASSWORD:
+  1. Click "Forgot Password?"
+  2. Enter email: test@example.com
+  3. Click "Send Reset Token"
+  4. COPY the token shown in the message
+  5. Paste token and enter new password
+  6. Click "Reset Password"
+  7. Login with new password
+
+🚪 LOGOUT:
+  1. Click the logout icon (top right)
+  2. Confirm logout
+  3. Back to login screen
+
+================================================================================
+  FILES CREATED
+================================================================================
+
+📂 lib/
+  ├── main.dart                          ← App entry point
+  ├── 📂 models/
+  │   └── user_model.dart               ← User data structure
+  ├── 📂 services/
+  │   ├── database_helper.dart          ← SQLite database
+  │   └── session_manager.dart          ← Session handling
+  └── 📂 screens/
+      ├── login_page.dart               ← Login UI
+      ├── register_page.dart            ← Registration UI
+      ├── forgot_password_page.dart     ← Password reset UI
+      └── home_page.dart                ← Main app UI
+
+================================================================================
+  FEATURES INCLUDED
+================================================================================
+
+✅ User Registration with validation
+✅ Secure Login with password hashing (SHA-256)
+✅ Password Reset with token system
+✅ Session Management (stay logged in)
+✅ Beautiful UI with gradients and animations
+✅ SQLite database for local storage
+✅ Form validation
+✅ Error handling
+✅ Loading indicators
+✅ Logout functionality
+
+================================================================================
+  UI COLOR SCHEMES
+================================================================================
+
+🔵 Login Page:       Blue → Purple gradient
+🟣 Register Page:    Purple → Blue gradient
+🟠 Forgot Password:  Orange → Red gradient
+🏠 Home Page:        Blue → Purple gradient
+
+All pages have:
+  • Smooth animations
+  • Rounded corners
+  • Shadows and elevation
+  • Professional icons
+  • Custom fonts (Poppins)
+
+================================================================================
+  DATABASE STRUCTURE
+================================================================================
+
+📊 USERS TABLE:
+  - id (auto-increment)
+  - email (unique)
+  - password (hashed)
+  - fullName
+  - phoneNumber
+  - createdAt
+
+🔑 RESET_TOKENS TABLE:
+  - id (auto-increment)
+  - email
+  - token
+  - expiresAt (1 hour validity)
+  - used (boolean flag)
+
+================================================================================
+  SECURITY FEATURES
+================================================================================
+
+🔒 Password Hashing:     SHA-256 encryption
+🔒 Session Storage:      SharedPreferences (encrypted)
+🔒 Email Validation:     RegEx pattern matching
+🔒 Token Expiry:         1 hour validity
+🔒 One-time Use:         Tokens can't be reused
+🔒 Unique Emails:        No duplicate accounts
+
+================================================================================
+  TROUBLESHOOTING
+================================================================================
+
+❌ Problem: Red lines in code / Import errors
+✅ Solution: Run "flutter pub get" first
+
+❌ Problem: App won't build
+✅ Solution:
+   - Check Flutter version (3.9.2+)
+   - Run: flutter clean
+   - Run: flutter pub get
+   - Run: flutter run
+
+❌ Problem: Can't login
+✅ Solution:
+   - Make sure you registered first
+   - Check email and password match
+   - Passwords are case-sensitive
+
+❌ Problem: Database error
+✅ Solution: Uninstall app and reinstall
+
+================================================================================
+  NEXT STEPS & CUSTOMIZATION
+================================================================================
+
+🎨 CHANGE COLORS:
+   Edit gradient colors in each screen file
+   Look for: Colors.blue.shade400 and Colors.purple.shade400
+
+✏️ CHANGE FONTS:
+   Edit main.dart, look for: GoogleFonts.poppinsTextTheme
+   Change to any Google Font name
+
+🌟 ADD FEATURES:
+   - Add profile picture
+   - Integrate travel API
+   - Add booking system
+   - Implement maps
+   - Add social login
+
+================================================================================
+  COMMANDS CHEAT SHEET
+================================================================================
+
+flutter pub get              # Install dependencies
+flutter run                  # Run app in debug mode
+flutter run --release        # Run in release mode
+flutter build apk            # Build Android APK
+flutter build ios            # Build iOS app
+flutter clean                # Clean build cache
+flutter doctor               # Check Flutter installation
+
+================================================================================
+  CONTACT & SUPPORT
+================================================================================
+
+📧 For questions or issues, check:
+   - SETUP_GUIDE.md (detailed documentation)
+   - Flutter documentation: https://flutter.dev
+   - Stack Overflow: flutter tag
+
+================================================================================
+
+                    🎉 YOUR APP IS READY TO USE! 🎉
+                           Happy Coding! ✈️
+
+================================================================================
+
